@@ -10,6 +10,8 @@ I hold a degree in **Computer Engineering** and build web applications, Python a
 ## Start here
 
 - **[Engineering case studies (PT-BR)](engenharia-de-software.md):** architecture and trade-offs across web applications, data workflows and corporate digital signage.
+- **[IT operations case studies (PT-BR)](operacao-e-infraestrutura.md):** GLPI proof of concept, distributed monitoring, Windows image, migrations and field diagnostics.
+- **[Monitoring lab](labs/monitoramento/README.md):** Python and SQLite, simulated signals, incident lifecycle and 11 automated tests.
 - **[Runnable Python demo](examples/indicadores/README.md):** two digital-signage indicators, synthetic data, no dependencies and 13 automated tests. This public demo is independent of the original client systems.
 - **[Fieldwork gallery (PT-BR)](midia-digital-ti.md):** interactive displays, LED panels and player support from Combo Mídia Indoor / Eletromidia work.
 

@@ -1,0 +1,5 @@
+{"device":"player-a","observed_at":"2026-01-01T12:00:00+00:00","reachable":false,"playing":false}
+{"device":"player-b","observed_at":"2026-01-01T12:00:00+00:00","reachable":true,"playing":false}
+{"device":"player-a","observed_at":"2026-01-01T12:01:00+00:00","reachable":false,"playing":false}
+{"device":"player-b","observed_at":"2026-01-01T12:01:00+00:00","reachable":true,"playing":false}
+{"device":"player-a","observed_at":"2026-01-01T12:02:00+00:00","reachable":true,"playing":true}

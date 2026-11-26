@@ -20,6 +20,10 @@ flowchart LR
 
 **Construtora Planeta — controle web e projeção.** A equipe integrou uma interface web local no tablet à estação que rodava o Resolume Arena. O fluxo permitia acionar a reprodução sem operar diretamente o computador. Participei dos ajustes do fluxo na sala imersiva e da instalação de cabos RS-232 em dois projetores. O agendamento automatizado do acionamento ficou como etapa a concluir. A interface de seleção que aparece na [galeria](midia-digital-ti.md) documenta a operação visual, sem atribuir toda a autoria à mesma pessoa.
 
+## Engenharia na operação: GLPI e monitoramento
+
+No [estudo de operação e infraestrutura](operacao-e-infraestrutura.md), detalho a prova de conceito de chamados e inventário no GLPI, o monitoramento dos pontos da operação, a imagem Windows e as configurações por destino. O [laboratório Python + SQLite](labs/monitoramento/README.md) demonstra regras de detecção e histórico com dados de exemplo, sem conexão com os sistemas históricos.
+
 ## Aplicações web e dados · projetos independentes
 
 | Projeto | Fluxo técnico | Decisões e limites |
