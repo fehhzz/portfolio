@@ -1,11 +1,17 @@
 ![Felipe Oliveira — Web Development, IT Support and Automation](portfolio-banner.svg)
 
-# Selected Work · Felipe Oliveira
+# Felipe Oliveira · Computer Engineering & Software
 
-I build web interfaces and digital tools through **Sky High Tech**, with a background in IT support, motion design and audiovisual production. This portfolio connects that experience to concrete project workflows and technical decisions.
+I hold a degree in **Computer Engineering** and build web applications, Python automation and software integrations. This portfolio documents technical decisions, implementation boundaries and the relationship between software and field operations.
 
 **Sorocaba, Brazil · Portuguese: native · English: intermediate**  
 [LinkedIn](https://www.linkedin.com/in/fehzoliver/) · [GitHub profile](https://github.com/fehhzz)
+
+## Start here
+
+- **[Engineering case studies (PT-BR)](engenharia-de-software.md):** architecture and trade-offs across web applications, data workflows and corporate digital signage.
+- **[Runnable Python demo](examples/indicadores/README.md):** two digital-signage indicators, synthetic data, no dependencies and 13 automated tests. This public demo is independent of the original client systems.
+- **[Fieldwork gallery (PT-BR)](midia-digital-ti.md):** interactive displays, LED panels and player support from Combo Mídia Indoor / Eletromidia work.
 
 ## Explore the projects
 
