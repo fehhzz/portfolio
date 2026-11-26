@@ -19,6 +19,10 @@ I build web interfaces and digital tools through **Sky High Tech**, with a backg
 | **Lead Hunter Pro** | Modular research, local CRM, enrichment and export | Python, Streamlit, pandas, Node.js | [Read](lead-hunter.md) |
 | **SKY-OS** | Portable knowledge, agent context and documented governance | Markdown, Skills, PowerShell | [Read](sky-os.md) |
 
+## IT fieldwork and digital signage
+
+[View the photo gallery and technical case studies (PT-BR)](midia-digital-ti.md). This section covers work carried out as part of the Combo Mídia Indoor / Eletromidia operations, including interactive displays, LED panels, player support and Scala/Python scripting.
+
 ## Professional focus
 
 - **Web development:** responsive interfaces, forms, APIs, data persistence and administrative tools.
@@ -32,10 +36,12 @@ I am interested in remote opportunities in web development, technical support an
 
 These are project summaries grounded in the current repositories. They distinguish implemented features from prototypes and remaining configuration. Operational source repositories remain private while publication is reviewed; this repository provides public technical case studies, not access to client data, credentials or internal company context.
 
-The projects are independent Sky High Tech work; this collection does not imply enterprise-scale deployments, commercial performance metrics or independently verified production readiness. A walkthrough can focus on interfaces, architecture and development decisions.
+The web and automation projects above are independent Sky High Tech work. The digital signage case study documents work performed as part of Combo Mídia Indoor / Eletromidia operations. This collection does not imply enterprise-scale deployments, commercial performance metrics or independently verified production readiness. A walkthrough can focus on interfaces, architecture and development decisions.
 
 ## Em português
 
 Sou **Felipe Oliveira**, de Sorocaba, com formação em Engenharia da Computação e Produção Audiovisual. Minha trajetória reúne suporte de TI na Eletromídia, experiência com motion design e projetos independentes de desenvolvimento web e automação pela Sky High Tech.
+
+Veja também os [casos de mídia digital e a galeria de fotos](midia-digital-ti.md).
 
 Os estudos acima mostram o problema de cada projeto, a estrutura implementada e as decisões técnicas. Busco oportunidades remotas em desenvolvimento, suporte técnico e automação, com interesse em continuar aprofundando integração de sistemas e soluções digitais.
