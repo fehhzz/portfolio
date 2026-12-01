@@ -19,6 +19,7 @@ Sou de Sorocaba/SP. Na **Sky High Tech**, desenvolvo aplicações web, integraç
 
 | Projeto | O que eu mostro no estudo | Tecnologias |
 | --- | --- | --- |
+| [Pátio Valet](patio-valet.md) | Controle de estacionamento: mapa de vagas, leitura assistida por foto, fila de retirada e sincronização. Estudo público, código privado. | JavaScript, Supabase, Gemini e Vercel |
 | [Sky High Tech](sky-high-tech.md) | Formulário → API → validação → banco → painel autenticado. O código prevê notificação, cuja entrega e configuração dependem do ambiente. | Next.js, TypeScript, Zod, Prisma, PostgreSQL, Better Auth |
 | [Kathellyn Cruz Studio](kathellyn-booking.md) | Regras de agenda fora da interface: escolher serviço e horário, registrar solicitação e manter a decisão final com o estúdio. | React, TanStack Start, TypeScript, PostgreSQL e PGlite |
 | [Gabrielle Castilho Studio](gabrielle-studio.md) | Disponibilidade verificada no servidor e solicitação persistida. Concorrência e permissões precisam de validação antes da operação. | Next.js, TypeScript, Supabase e Server Actions |
