@@ -10,6 +10,7 @@ Based in **Sorocaba, Brazil**. I build web applications, integrate APIs and auto
 
 | Project | Evidence |
 | --- | --- |
+| [Pátio Valet](patio-valet.md) | Parking and vehicle handoff, assisted plate capture and offline sync. Public case study; private source. |
 | [Sky High Tech](sky-high-tech.md) | Validated lead intake, PostgreSQL persistence and authenticated administration. |
 | [Kathellyn Cruz Studio](kathellyn-booking.md) | Scheduling rules, availability and manual approval. |
 | [Gabrielle Castilho Studio](gabrielle-studio.md) | Server-side availability checks and appointment requests stored in Supabase. |
