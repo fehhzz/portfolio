@@ -1,58 +1,47 @@
-![Felipe Oliveira — Web Development, IT Support and Automation](portfolio-banner.svg)
+![Felipe Oliveira | Engenharia da Computação, software, automação e infraestrutura](portfolio-banner.svg)
 
-# Felipe Oliveira · Computer Engineering & Software
+# Portfólio técnico de Felipe Oliveira
 
-I hold a degree in **Computer Engineering** and build web applications, Python automation and software integrations. This portfolio documents technical decisions, implementation boundaries and the relationship between software and field operations.
+**Engenharia da Computação · Desenvolvimento de software · Automação · Operações de TI**
 
-**Sorocaba, Brazil · Portuguese: native · English: intermediate**  
-[LinkedIn](https://www.linkedin.com/in/fehzoliver/) · [GitHub profile](https://github.com/fehhzz)
+Sou de Sorocaba/SP. Na **Sky High Tech**, desenvolvo aplicações web, integrações por API e ferramentas de automação. Na **Combo Mídia Indoor / Eletromidia**, trabalhei com programação de mídia digital, suporte a usuários e diagnóstico de sistemas que envolvem software, rede e equipamentos.
 
-## Start here
+[Baixar portfólio em PDF](Portfolio_TI_Felipe_Oliveira.pdf) · [English overview](README.en.md) · [LinkedIn](https://www.linkedin.com/in/fehzoliver/) · [Perfil GitHub](https://github.com/fehhzz)
 
-- **[Download the IT portfolio (PDF, PT-BR)](Portfolio_TI_Felipe_Oliveira.pdf):** a 10-page overview of software, automation, IT support and infrastructure projects.
-- **[Engineering case studies (PT-BR)](engenharia-de-software.md):** architecture and trade-offs across web applications, data workflows and corporate digital signage.
-- **[IT operations case studies (PT-BR)](operacao-e-infraestrutura.md):** GLPI proof of concept, distributed monitoring, Windows image, migrations and field diagnostics.
-- **[Monitoring lab](labs/monitoramento/README.md):** Python and SQLite, simulated signals, incident lifecycle and 11 automated tests.
-- **[Runnable Python demo](examples/indicadores/README.md):** two digital-signage indicators, synthetic data, no dependencies and 13 automated tests. This public demo is independent of the original client systems.
-- **[Fieldwork gallery (PT-BR)](midia-digital-ti.md):** interactive displays, LED panels and player support from Combo Mídia Indoor / Eletromidia work.
+## Por onde começar
 
-## Explore the projects
+- **Quero ver código:** [laboratório de monitoramento em Python e SQLite](labs/monitoramento/README.md) e [indicadores de mídia digital em Python](examples/indicadores/README.md). São duas demonstrações públicas com dados fictícios e **24 testes automatizados no total**.
+- **Quero ver sistemas e integrações:** [estudos de engenharia de software](engenharia-de-software.md), da validação no servidor à persistência, agenda e revisão de permissões.
+- **Quero ver suporte e infraestrutura:** [GLPI, Zabbix, imagem Windows e migrações](operacao-e-infraestrutura.md), com exemplos de diagnóstico e do que chegou a ser implementado.
+- **Quero ver o trabalho em campo:** [casos por empresa e local](atuacao-tecnica.md) e [galeria de mídias digitais](midia-digital-ti.md).
 
-| Project | What it demonstrates | Technologies | Case study |
-| --- | --- | --- | --- |
-| **Sky High Tech** | Website, lead API, authentication and administration | Next.js, TypeScript, Prisma, PostgreSQL, Better Auth | [Read](sky-high-tech.md) |
-| **Kathellyn Cruz Studio** | Scheduling rules, manual approval and admin workflows | React, TanStack Start, PostgreSQL, PGlite | [Read](kathellyn-booking.md) |
-| **Gabrielle Castilho Studio** | Service presentation and appointment requests | Next.js, TypeScript, Supabase | [Read](gabrielle-studio.md) |
-| **RW Wear** | Catalog navigation, filtering and contact-based purchase flow | HTML, CSS, JavaScript, Supabase | [Read](rw-wear.md) |
-| **Ludmila Tavares Lash Studio** | Responsive editorial design, galleries and contact journey | React, TypeScript, TanStack Start, Tailwind CSS | [Read](ludmila-studio.md) |
-| **Lead Hunter Pro** | Modular research, local CRM, enrichment and export | Python, Streamlit, pandas, Node.js | [Read](lead-hunter.md) |
-| **SKY-OS** | Portable knowledge, agent context and documented governance | Markdown, Skills, PowerShell | [Read](sky-os.md) |
+## Desenvolvimento de software e automação
 
-## IT fieldwork and digital signage
+| Projeto | O que eu mostro no estudo | Tecnologias |
+| --- | --- | --- |
+| [Sky High Tech](sky-high-tech.md) | Formulário → API → validação → banco → painel autenticado. O código prevê notificação, cuja entrega e configuração dependem do ambiente. | Next.js, TypeScript, Zod, Prisma, PostgreSQL, Better Auth |
+| [Kathellyn Cruz Studio](kathellyn-booking.md) | Regras de agenda fora da interface: escolher serviço e horário, registrar solicitação e manter a decisão final com o estúdio. | React, TanStack Start, TypeScript, PostgreSQL e PGlite |
+| [Gabrielle Castilho Studio](gabrielle-studio.md) | Disponibilidade verificada no servidor e solicitação persistida. Concorrência e permissões precisam de validação antes da operação. | Next.js, TypeScript, Supabase e Server Actions |
+| [RW Wear](rw-wear.md) | Catálogo com filtros e fluxo de compra por contato. | HTML, CSS, JavaScript e Supabase |
+| [Ludmila Tavares Lash Studio](ludmila-studio.md) | Interface editorial responsiva, galeria e jornada de contato. | React, TypeScript, TanStack Start e Tailwind CSS |
+| [Lead Hunter Pro](lead-hunter.md) | Pesquisa e análise → painel → persistência local → exportação CSV/XLSX. O estudo preserva contatos e sessões privadas. | Python, Streamlit e pandas |
+| [SKY-OS](sky-os.md) | Organização de conhecimento, contexto para agentes e regras documentadas para uso entre ferramentas. | Markdown, Skills e PowerShell |
 
-[View the photo gallery and technical case studies (PT-BR)](midia-digital-ti.md). This section covers work carried out as part of the Combo Mídia Indoor / Eletromidia operations, including interactive displays, LED panels, player support and Scala/Python scripting.
+## Programação aplicada e operação de TI
 
-## Professional focus
+| Caso | Minha atuação e o que pode ser conferido |
+| --- | --- |
+| [Apex Tool Group e Schaeffler](midia-digital-ti.md#programação-por-trás-dos-painéis) | Ajuste e depuração de indicadores em **Scala Designer + Python 2.7**, via Python ActiveX e `scalalib`: dias sem acidentes e contagem regressiva. |
+| [GLPI e inventário](operacao-e-infraestrutura.md) | Configurei uma prova de conceito para relacionar chamados e ativos por patrimônio, número de série, categoria e localização. Não foi implantação corporativa. |
+| [Monitoramento distribuído](operacao-e-infraestrutura.md) | Usei Zabbix, ferramentas de mídia, GLPI e acesso remoto para diagnosticar rede, host, player e tela. A demonstração pública modela incidentes em SQLite com dados sintéticos. |
+| [Imagem Windows, Kanjiko e migrações](operacao-e-infraestrutura.md) | Preparei uma imagem Windows com Sysprep e DISM; usei checklists para separar a configuração comum de ajustes como AppServer e RSS. |
+| [Construtora Planeta, Megatempo e Unimed](midia-digital-ti.md) | Controle local e RS-232, diagnóstico de rede em painéis de LED e recuperação de pontos de mídia. Veja as fotos e o contexto de cada atendimento. |
 
-- **Web development:** responsive interfaces, forms, APIs, data persistence and administrative tools.
-- **IT support:** user support, hardware/software diagnosis, Windows and Microsoft tools, networks, GLPI and Zabbix.
-- **Automation:** Python workflows, system integration and AI-assisted tools.
-- **Creative technology:** motion design, video editing and audiovisual experience.
+## Formação e competências
 
-I am interested in remote opportunities in web development, technical support and automation. My English is strongest in reading, technical documentation and written communication.
+- **Engenharia da Computação**, Centro Universitário UniFatecie (2022–2025).
+- **Produção Audiovisual**, Athon Ensino Superior, concluída em 2025. Experiência com motion design e edição antes da transição para TI.
+- **Software e dados:** Python, JavaScript/TypeScript, React, Next.js, APIs REST, PostgreSQL, Supabase, Git e testes.
+- **Sistemas e operação:** suporte N1/N2, Windows e Linux, GLPI, Zabbix, TeamViewer, MeshCentral, redes, inventário e documentação.
 
-## About this portfolio
-
-These are project summaries grounded in the current repositories. They distinguish implemented features from prototypes and remaining configuration. Operational source repositories remain private while publication is reviewed; this repository provides public technical case studies, not access to client data, credentials or internal company context.
-
-The web and automation projects above are independent Sky High Tech work. The digital signage case study documents work performed as part of Combo Mídia Indoor / Eletromidia operations. This collection does not imply enterprise-scale deployments, commercial performance metrics or independently verified production readiness. A walkthrough can focus on interfaces, architecture and development decisions.
-
-## Em português
-
-Sou **Felipe Oliveira**, de Sorocaba, com formação em Engenharia da Computação e Produção Audiovisual. Minha trajetória reúne suporte de TI na Eletromídia, experiência com motion design e projetos independentes de desenvolvimento web e automação pela Sky High Tech.
-
-[Baixar portfólio profissional de TI em PDF](Portfolio_TI_Felipe_Oliveira.pdf).
-
-Veja também os [casos de mídia digital e a galeria de fotos](midia-digital-ti.md).
-
-Os estudos acima mostram o problema de cada projeto, a estrutura implementada e as decisões técnicas. Busco oportunidades remotas em desenvolvimento, suporte técnico e automação, com interesse em continuar aprofundando integração de sistemas e soluções digitais.
+Os projetos autorais da Sky High Tech e as demonstrações públicas estão separados dos trabalhos executados em equipe na Combo / Eletromidia. Os estudos descrevem minha contribuição e o estágio de cada entrega. O código dos clientes, ambientes internos e credenciais não fazem parte deste repositório.
