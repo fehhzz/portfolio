@@ -9,6 +9,7 @@ I hold a degree in **Computer Engineering** and build web applications, Python a
 
 ## Start here
 
+- **[Download the IT portfolio (PDF, PT-BR)](Portfolio_TI_Felipe_Oliveira.pdf):** a 10-page overview of software, automation, IT support and infrastructure projects.
 - **[Engineering case studies (PT-BR)](engenharia-de-software.md):** architecture and trade-offs across web applications, data workflows and corporate digital signage.
 - **[IT operations case studies (PT-BR)](operacao-e-infraestrutura.md):** GLPI proof of concept, distributed monitoring, Windows image, migrations and field diagnostics.
 - **[Monitoring lab](labs/monitoramento/README.md):** Python and SQLite, simulated signals, incident lifecycle and 11 automated tests.
@@ -49,6 +50,8 @@ The web and automation projects above are independent Sky High Tech work. The di
 ## Em português
 
 Sou **Felipe Oliveira**, de Sorocaba, com formação em Engenharia da Computação e Produção Audiovisual. Minha trajetória reúne suporte de TI na Eletromídia, experiência com motion design e projetos independentes de desenvolvimento web e automação pela Sky High Tech.
+
+[Baixar portfólio profissional de TI em PDF](Portfolio_TI_Felipe_Oliveira.pdf).
 
 Veja também os [casos de mídia digital e a galeria de fotos](midia-digital-ti.md).
 
